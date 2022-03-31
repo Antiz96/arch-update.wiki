@@ -1,5 +1,3 @@
-# DOCUMENTATION
-
 ## SYNOPSIS
 arch-update [OPTION]
 
