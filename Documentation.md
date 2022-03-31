@@ -1,19 +1,19 @@
-# SYNOPSIS
+## SYNOPSIS
 arch-update [OPTION]
 
-# DESCRIPTION
+## DESCRIPTION
 A (.desktop) clickeable icon that automatically changes to act as a pacman update notifier/applier, easy to integrate with any DE/WM, docks, launchbars or app menus.
 <br>
 Optionnal support for the AUR (through **yay**) and desktop notifications.
 
-# OPTIONS
+## OPTIONS
 If no option is passed, perform the main update function : Check for available updates and print the list of packages available for update, then ask for the user's confirmation to proceed with the installation (**pacman -Syu**).
 <br>
 It also supports AUR packages if **yay** is installed.
 <br>
 The update function is launched when you click on the (.desktop) icon.
 
-## -c, --check
+### -c, --check
 Check for available updates and change the (.desktop) icon if there are.
 <br>
 It sends a desktop notification if **libnotify** is installed.
@@ -24,12 +24,12 @@ The **--check** option is automatically launched at boot and then every hour if 
 <br>
 **systemctl --user enable --now arch-update.timer**
 
-## -h, --help
+### -h, --help
 Print the help
 
-# EXIT STATUS
-## 0      
+## EXIT STATUS
+### 0      
 if OK
 
-## 1      
+### 1      
 if problems (user didn't gave confirmation to proceed with the installation, a problem happenned during the update process, the user passed an invalid option, ...)
