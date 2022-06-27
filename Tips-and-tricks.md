@@ -23,5 +23,5 @@ See https://www.freedesktop.org/software/systemd/man/systemd.time.html
 If you want Arch-Update to show the packages version changes in the main **update** function, launch the following command : 
 <br>
 ```
-sudo sed -i "s/ | awk '{print \$1}'//g" /usr/bin/arch-update.sh
+sudo sed -i "s/ | awk '{print \$1}'//g" /usr/bin/arch-update
 ```
