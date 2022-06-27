@@ -20,12 +20,8 @@ The timer needs to be re-enabled to apply changes, you can do so by typing the f
 See https://www.freedesktop.org/software/systemd/man/systemd.time.html
 
 ## Show packages version changes
-If you want Arch-Update to show the packages version changes in the main **update** function, you can edit the **/usr/bin/arch-update** file (with root privileges) and delete the following part from the **PACKAGES** and **AURPACKAGES** variables at **line 15 and 19** :
+If you want Arch-Update to show the packages version changes in the main **update** function, launch the following command : 
 <br>
-| awk '{print $1}'
-<br>
-So they respectively look like this :
-<br>
-**PACKAGES=$(checkupdates)**
-<br>
-**AURPACKAGES=$(yay -Qua)**
+```
+sudo sed -i "s/ | awk '{print \$1}'//g" /usr/bin/arch-update.sh
+```
