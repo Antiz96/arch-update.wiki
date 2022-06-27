@@ -24,6 +24,9 @@ The **--check** option is automatically launched at boot and then every hour if 
 <br>
 **systemctl --user enable --now arch-update.timer**
 
+### -v, --version
+Print the current version.
+
 ### -h, --help
 Print the help
 
