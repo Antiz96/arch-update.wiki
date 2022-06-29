@@ -11,7 +11,8 @@ Arch-Update supports desktop notifications when performing the **--check** funct
 See https://wiki.archlinux.org/title/Desktop_notifications
 
 ## Modify the auto-check cycle
-If you enabled the systemd.timer, the **--check** option is launched automatically at boot and then every hour
+If you enabled the systemd.timer, the **--check** option is launched automatically at boot and then every hour.
+<br>
 <br>
 If you want to change that cycle, you can edit the **/usr/lib/systemd/user/arch-update.timer** file (*or **/etc/systemd/user/arch-update.timer** if you installed arch-update from source*) and modify the **OnUnitActiveSec** value
 <br>
