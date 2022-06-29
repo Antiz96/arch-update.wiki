@@ -16,7 +16,7 @@ The update function is launched when you click on the (.desktop) icon.
 ### -c, --check
 Check for available updates and change the (.desktop) icon if there are.
 <br>
-It sends a desktop notification if **libnotify** is installed.
+It sends a desktop notification if [libnotify](https://archlinux.org/packages/extra/x86_64/libnotify/) is installed.
 <br>
 It supports AUR updates if [yay](https://aur.archlinux.org/packages/yay) or [paru](https://aur.archlinux.org/packages/paru) is installed.
 <br>
