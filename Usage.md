@@ -3,7 +3,7 @@ The (.desktop) icon is located in **/usr/share/applications/arch-update.desktop*
 <br>
 It will automatically change depending on different states (cheking for updates, updates available, installing updates, up to date).
 <br> 
-It will launch the main **update** function when clicked. It is easy to integrate with any DE/WM, docks, launchbars or app menus.
+It will launch the main **update** function when clicked. It is easy to integrate with any DE/WM, docks, launch bars or app menus.
 
 ## The systemd service and timer
 There is a systemd service in **/usr/lib/systemd/user/arch-update.service** that launches the **--check** function.
