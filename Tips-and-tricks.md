@@ -17,7 +17,9 @@ If you want to change that cycle, you can edit the **/usr/lib/systemd/user/arch-
 <br>
 The timer needs to be re-enabled to apply changes, you can do so by typing the following command :
 <br>
-**systemctl --user enable --now arch-update.timer**
+```
+systemctl --user enable --now arch-update.timer
+```
 <br>
 See https://www.freedesktop.org/software/systemd/man/systemd.time.html
 
