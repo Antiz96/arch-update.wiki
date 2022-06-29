@@ -8,8 +8,12 @@ It will launch the main **update** function when clicked. It is easy to integrat
 ## The systemd service and timer
 There is a systemd service in **/usr/lib/systemd/user/arch-update.service** (*or in **/etc/systemd/user/arch-update.service** if you installed arch-update from source*) that launches the **--check** function.
 <br>
+<br>
 There's  also  a  systemd timer in **/usr/lib/systemd/user/arch-update.timer** (*or in **/etc/systemd/user/arch-update.timer** if you installed arch-update from source*) that automatically launches the systemd service at boot and then every hour.
+<br>
 <br> 
 In order to make the systemd timer work, you need to enable it with the following command :
 <br>
-**systemctl --user enable --now arch-update.timer**
+```
+systemctl --user enable --now arch-update.timer
+```
