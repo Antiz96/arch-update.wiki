@@ -1,7 +1,9 @@
 ## AUR Support
-Arch-Update supports AUR packages when checking and installing updates if **yay** is installed
+Arch-Update supports AUR packages when checking and installing updates if **yay** or **paru** is installed
 <br>
 See https://github.com/Jguer/yay and https://aur.archlinux.org/packages/yay
+<br>
+See https://github.com/morganamilo/paru and https://aur.archlinux.org/packages/paru
 
 ## Desktop notifications Support
 Arch-Update supports desktop notifications when performing the **--check** function if **libnotify (notify-send)** is installed
