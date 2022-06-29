@@ -22,7 +22,9 @@ It supports AUR updates if [yay](https://aur.archlinux.org/packages/yay) or [par
 <br>
 The **--check** option is automatically launched at boot and then every hour if you enabled the **systemd.timer** with the following command :
 <br>
-**systemctl --user enable --now arch-update.timer**
+```
+systemctl --user enable --now arch-update.timer
+```
 
 ### -v, --version
 Print the current version.
